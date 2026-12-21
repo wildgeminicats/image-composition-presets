@@ -7,7 +7,7 @@
 ## 中身
 
 - [`wagara-prompt-generator.md`](wagara-prompt-generator.md)：指示書の本体。構図の型（A〜D）、文様の書き方、伝統色の目安、出力形式、共通英文、完成見本4案
-- [`examples/`](examples/)：12柄を1枚に並べた見本帳のプロンプト（画像は未生成）
+- [`examples/`](examples/)：12柄を1枚に並べた見本帳のプロンプトと、ChatGPT での生成例
 
 ## 4つの型
 
