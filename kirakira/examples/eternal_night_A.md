@@ -1,11 +1,21 @@
-# 永遠の夜、星の光の中でほほ笑む女性（v5・A型）
+# Eternal Night · 永遠の夜
 
-```
-Goal: 永遠の夜、星の光の中でほほ笑む女性を、ステンドグラスと宝石のきらめきで画面いっぱいに描く。
-Canvas: 縦3:4。余白なしの全面構成。主役は上半身で、画面高の80%前後。
-[Subject] 穏やかにほほ笑む女性1人。黒のゴシックドレス（レース、ラメのチュール、パールのビーズ）、クリスタルのティアラ、長い髪と光る細いおくれ毛。大きな瞳は強いシアンで、丸いハイライトと十字のきらめき。参照画像がある場合は顔立ち・髪型・基本配色・同一性を維持し、表情とポーズだけ変える。
-[Composition] 主役は中央の縦軸上、やや下寄り。背景の全面を夜空のステンドグラス（星座、三日月、同心円、軌道線）と、青く光る蝶と薔薇で埋める。顔まわりを一番明るくし、星の光が顔をやさしく照らす。光の粒は顔から離し、焦点の近くで大きく多く、縁で小さく少なく。視線は顔→ティアラ→周囲の星へ流れる。関係が一目で読めること。
-[Palette] 深青・藍・紫・シアン主体、ドレスは黒。差し色は金だけで、星の光の小さな点に限る。
-[Direction] 背後からの強い逆光、髪と輪郭のリムライト、ステンドグラスから落ちる色づいた光、背景のシャンデリアのような玉ボケ。細い製図線、小さな菱形と点、四芒星の十字のきらめき（六芒の星形は使わない）。落とし所は「星の光の中のほほ笑み」1つに絞り、蝶と薔薇は補強だけに使う。レンズフレアはごく弱く。
-Avoid: 文字、署名、透かし、ロゴ、赤十字、実在の標章、写実背景、主役の複数化、緑や黄色が主になる配色、濁った低コントラストの色、夕焼けや暖色の光、虹色・プリズム、写真的なボケやフィルム粒子。
+[English guide](../README.md) · [日本語ガイド](../README.ja.md)
+
+**Preset A · Gold accent.** Follow the light from the smile to the tiara and out to the stars. The English prompt below translates the original v5 example. The illustration is the original sample.
+
+**A型・差し色は金。** ほほ笑みからティアラ、周囲の星へと視線を導く例です。下の英文はv5の生成指示を英訳したものです。画像は当時の生成例を掲載しています。
+
+![A smiling woman under starlight / 星の光の中でほほ笑む女性](eternal_night_A.png)
+
+## English prompt · 画像生成用プロンプト
+
+```text
+Goal: In an eternal night, portray an adult woman smiling in starlight. Fill the frame with the shimmer of stained glass and jewels.
+Canvas: Portrait, 3:4. Fill the entire frame without blank margins. Show the upper body at about 80% of the image height.
+[Subject] One adult woman with a gentle smile, a black lace Gothic dress with glittering tulle and pearl beads, a crystal tiara, long hair and fine glowing flyaways. Give her large vivid cyan eyes with a round highlight and a cross-shaped glint. If a reference image is provided, preserve her identity, facial features, hairstyle and base colors. Change only her expression and pose.
+[Composition] Place her slightly below center on the vertical axis. Fill the background with a stained-glass night sky featuring constellations, a crescent moon, concentric circles and orbital paths, plus luminous blue butterflies and roses. Keep the area around her face brightest, with soft starlight on her features. Keep sparkles off her face. Make them larger and more numerous near the focal point, smaller and sparser toward the edges. Guide the eye from her face to the tiara and then to the surrounding stars. Make this path clear at a glance.
+[Palette] Deep blue, indigo, violet and cyan with a black dress. Reserve gold, the sole accent, for tiny points of starlight.
+[Direction] Use strong backlighting, rim light along her hair and silhouette, colored caustics from the stained glass and chandelier-like bokeh in the background. Include fine drafting lines, small diamonds, dots and four-pointed cross-shaped glints. Avoid six-pointed stars. Keep her smile in starlight as the single focus, with butterflies and roses in supporting roles. Use only a very subtle lens flare.
+Avoid: Text, signatures, watermarks, logos, red cross emblems, real-world insignia, photorealistic backgrounds, multiple subjects, green- or yellow-dominant palettes, muddy low-contrast colors, sunset or warm lighting, rainbow or prismatic effects, photographic blur and film grain.
 ```

@@ -1,45 +1,36 @@
-# キラキラ画像構成パラメータセット
+# Kirakira · Illustration composition presets
 
-バージョン：v5.1（5.1.0）
+**English** · [日本語](README.ja.md) · Version 5.2.0
 
-AI画像生成で「キラキラ系」の女性イラストを作るための、構図・配色・光の置き方のパラメータセットです。特定の作品・キャラクター・衣装の複製ではなく、構図の型として使うことを目的にしています。ChatGPTでの画像生成を前提にしています。
+Create luminous illustrations of adult women in ChatGPT. Choose a layout, set the palette and direct the light toward the subject. Use these presets for original designs. Do not copy specific works, characters or costumes, or use these presets to sexualize minors or anyone who appears underage.
 
-## 利用上の注意
+[Open the presets and English template](kirakira_parameter_set.md) · [See a complete example](examples/eternal_night_A.md)
 
-- 主役は成人として描くことを前提にしています。
-- ロリコン系・ペド系の画像生成、また未成年に見える人物を性的・扇情的に描く用途には使わないでください。
+## Choose a preset
 
-## 中身
-
-- [`kirakira_parameter_set.md`](kirakira_parameter_set.md)：共通パラメータ、5つの構図プリセット（A〜E型）、ネガティブ指定、ChatGPT向け共通テンプレート
-- [`examples/`](examples/)：テーマから作ったプロンプトと生成例
-
-## 5つのプリセット
-
-| 型 | 内容 |
+| Preset | Composition |
 |---|---|
-| A | ステンドグラス・宝石密度型（全面構成・上半身） |
-| B | 白地・幾何学図面型（大きな円環と小さなシルエット） |
-| C | 斜め切り取り・瞳型（白黒＋瞳の1色） |
-| D | アーチ額縁・和装密度型 |
-| E | 蝶の羽・白枠型 |
+| A | Upper-body portrait surrounded by stained glass and jewels |
+| B | Small silhouette and a large geometric diagram on white |
+| C | Diagonal monochrome crop with color confined to the eyes |
+| D | Floral kimono framed by an ornate arch |
+| E | Full-length figure with butterfly wings on white |
 
-## 使い方
+## Quick start
 
-1. テーマに合う型を1つ選ぶ
-2. 共通テンプレートの Canvas・[Composition]・[Palette] に、その型の主役の大きさ・構図・配色を入れる
-3. 差し色を金・赤・紫・黄緑から1色だけ選ぶ
-4. D型では[パラメータセットのD型](kirakira_parameter_set.md)の英文末尾2文を [Direction] に入れる。虹色はアーチの象嵌に限定し、炎や手持ちガラスが見える場合はその光を顔より弱くする
-5. ChatGPTに貼って生成する
+Describe your idea in your preferred language. For example, ask ChatGPT to use preset A for an adult woman smiling under the stars, with gold as the only accent, and to prepare the image prompt in English.
 
-## 生成例
+1. Choose a preset in the [parameter guide](kirakira_parameter_set.md).
+2. Fill in the English template with the subject, scale, layout, palette and a single accent. Follow the preset's color rules.
+3. For D, include the last two sentences of its prompt in [Direction] once. They confine iridescence to the arch inlay and soften highlights on any visible flame or handheld glass.
+4. Apply the appropriate negative prompts, replace all placeholders in English and ask ChatGPT to generate the image.
 
-テーマ「永遠の夜、星の光の中でほほ笑む女性」（A型・差し色は金）
+## Eternal Night · Preset A
 
-![永遠の夜、星の光の中でほほ笑む女性](examples/eternal_night_A.png)
+![An adult woman smiling in starlight, surrounded by stained glass and jewels](examples/eternal_night_A.png)
 
-プロンプト：[`examples/eternal_night_A.md`](examples/eternal_night_A.md)
+[Read the English prompt and bilingual notes](examples/eternal_night_A.md)
 
-## ライセンス
+## License
 
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja)（表示 - 非営利 4.0 国際）。作者名（Doraneko840）を表示すれば、非営利に限り複製・改変・再配布できます。詳しくは [LICENSE](../LICENSE) を参照してください。
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Credit **Doraneko840** when sharing or adapting the material for noncommercial use. See the [license](../LICENSE).
