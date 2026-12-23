@@ -1,6 +1,6 @@
-# キラキラ画像構成パラメータセット v5
+# キラキラ画像構成パラメータセット v5.1
 
-バージョン：5.0.0（2026-12-11）
+バージョン：5.1.0（2026-12-23）
 
 ## 利用上の注意
 
@@ -52,9 +52,10 @@
 
 - 構図：アーチ型の装飾枠の中に人物を収め、花柄の衣装と背景模様を全面に敷き詰める。
 - 主役の大きさ：画面高の75-90%
-- 配色：藍と紫が基調、差し色は共通の4色から1色だけ。虹色の光沢はD型だけの例外として加える
+- 配色：藍と紫が基調、差し色は共通の4色から1色だけ。虹色の光沢はアーチ枠の象嵌だけに入れる。
+- 光の置き方：顔まわりを最も明るくする。炎や手に持ったガラスが見える場合は、そのハイライトを柔らかな単色にし、顔より暗く抑える。
 
-プロンプト（{subject}を自分の題材に置換）：`{subject} inside an ornate arched frame, floral kimono with dense patterns, stained-glass and mosaic background, iridescent holographic sheen, indigo and violet base palette with jewel accents, symmetrical decorative composition, intricate ornament filling every corner, volumetric light rays, jeweled hair ornaments, faceted gems, pearl beading, bow accents and floral appliques`
+プロンプト（{subject}を自分の題材に置換）：`{subject} inside an ornate arched frame, floral kimono with dense patterns, stained-glass and mosaic background, iridescent holographic sheen, indigo and violet base palette with jewel accents, symmetrical decorative composition, intricate ornament filling every corner, volumetric light rays, jeweled hair ornaments, faceted gems, pearl beading, bow accents and floral appliques. Confine the iridescent sheen exclusively to the inlay of the arch. Keep iridescent reflections within the arch inlay, and render any visible flame or handheld glass with a softer, single-hue highlight below the brightness of the face.`
 
 - 注：虹色・プリズムはD型だけの要素とする
 
@@ -111,6 +112,12 @@ Avoid: 文字、署名、透かし、赤十字、実在の標章、写実背景�
 ```
 
 上の5プリセットは、このテンプレートの Canvas・[Composition]・[Palette] に各プリセットの主役の大きさ・構図・配色を入れる形でそのまま使えます。
+
+D型では [Direction] に、アーチの象嵌と手元の光に関する英文2文を加えます。炎やガラスを新たに描き足す必要はありません。
+
+## v5.1.0の変更点
+
+- D型にK10 M2を採用。虹色の光沢をアーチの象嵌に限定し、炎や手持ちガラスの光を顔より控えめにした。
 
 ## v4からの変更点
 
