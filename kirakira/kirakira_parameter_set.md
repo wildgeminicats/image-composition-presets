@@ -1,8 +1,8 @@
-# Kirakira composition presets v5.2
+# Kirakira composition presets v5.3
 
 **English** · [日本語](kirakira_parameter_set.ja.md) · [Quick start](README.md)
 
-Version 5.2.0 · 2026-12-23
+Version 5.3.0 · 2026-12-26
 
 Use these presets to compose original illustrations of adults. Do not use them to sexualize minors or anyone who appears underage, or to replicate specific works, characters or costumes.
 
@@ -16,6 +16,8 @@ Use these presets to compose original illustrations of adults. Do not use them t
 - Motifs include rings, crescent moons, four-pointed cross-shaped glints, orbital paths, butterflies, roses, stained glass and silhouettes of castles and cats. Keep the glints distinct from six-pointed stars.
 - Avoid text, signatures, logos, red cross emblems, photographic backgrounds, multiple subjects and excessive green or yellow.
 
+For A, C and E, use the preset-specific Direction block instead of the generic drafting-line direction. Preset-specific layout, focal treatment and palette take precedence over shared settings. For B and D, retain the v5.2 shared direction and their existing exceptions.
+
 Replace `{subject}` with an English description of the adult subject. For preset A, replace `{dress_color}` with a color, using black by default.
 
 ## A_stained_glass_jewel · Stained glass and jewels
@@ -25,6 +27,15 @@ Replace `{subject}` with an English description of the adult subject. For preset
 - **Palette** — Deep blue, violet and cyan. Start with a black dress, or choose white, navy or deep violet to suit the subject. Use vivid cyan eyes unless the subject specifies another color.
 
 `{subject}, upper body, {dress_color} gothic dress with lace, dense stained-glass background, luminous blue butterflies and roses, jewel-like sparkles, deep indigo and violet palette, intricate details filling the entire frame, radiant backlight, rim light outlining the silhouette and hair, volumetric light rays, colored caustics from the stained glass, chandelier-like bokeh in the background, glitter tulle and pearl beading on the dress, crystal tiara, large eyes with a round highlight and a cross-shaped glint, fine glowing stray strands, sparkles kept away from the face`
+
+**Direction (v5.3; tested wording)**
+
+```text
+Keep one focal idea; props support it. Keep the area around the face brightest locally, and keep sparkles away from the face, larger and more numerous near the focal point, smaller and sparser at the edges.
+Keep the facial planes clear and smoothly shaded, with no decorative fragments crossing the eyes or mouth. Concentrate crisp jewel glints at a few attached ornaments; let smaller, lower-contrast repetitions recede behind the silhouette. Separate a broad foreground shape, the readable upper-body silhouette and the finer background lattice. Let the main cool light establish one consistent rim-light direction; place highlights only on surfaces facing it.
+```
+
+Keep the 70–95% scale, full-frame density, cool palette and one accent. Do not introduce rainbow or prismatic effects (the existing D-only exception is unchanged); keep stained-glass reflections within the prescribed palette. This latter restriction restates the existing rule, not a separate trial result.
 
 ## B_white_geometry · Geometric drawing on white
 
@@ -43,6 +54,15 @@ Replace `{subject}` with an English description of the adult subject. For preset
 
 `{subject} face revealed only inside a sharp diagonal slash across a white background, monochrome ink illustration, one vivid accent color in the eyes only, crystal shards with bright edge highlights scattering from the slash edges, radial iris pattern, slightly tall oval pupil, round highlight at the top and cross-shaped glint at the center, tiny dot highlights along the iris edge, thick clumped eyelashes, extreme negative space, graphic poster design`
 
+**Direction (v5.3; tested wording)**
+
+```text
+Keep one focal idea; props support it. Make the iris the focal contrast rather than the physically brightest area.
+Use one continuous diagonal opening with crisp edges. Keep the intended visible eye fully readable within that opening. Keep the strongest local contrast within the iris; restrict the single vivid accent to the iris and nowhere else. Let small monochrome fragments decrease in size and frequency away from the cut, without crossing the pupil. Preserve clean white space outside the band.
+```
+
+Do not force drafting lines, orbital paths or geometry beyond the band. The iris is the only accent and the focal contrast; the shared brightest-face rule is superseded here. Specify an adult subject. If a cropped image does not establish apparent adult age, do not treat the visual check as passed merely because the prompt specified an adult.
+
 ## D_ornate_arch · Ornate arch and floral kimono
 
 - **Composition** — Frame the subject within an ornate arch. Fill the canvas with floral fabric and background patterns.
@@ -59,6 +79,15 @@ Replace `{subject}` with an English description of the adult subject. For preset
 - **Palette** — White with a single wing color chosen from blue, violet or red.
 
 `{subject} full body with huge butterfly wings, centered inside a thin ornamental rectangular frame on white background, wings in a single dominant color, lower body dissolving into small square pixels, fine geometric linework in the corners, elegant poster composition, rim light along the wing edges, semi-translucent chiffon, soft mist and a few dust motes, floating water droplets, long flowing hair`
+
+**Direction (v5.3; tested wording)**
+
+```text
+Keep one focal idea; props support it. Keep the subject and wing contours visually separated.
+Show one coherent paired wing structure attached behind the shoulders; retain a clearly readable torso and limb silhouette. Keep the near and far wing contours separated, using restrained highlights along selected leading edges in the single wing hue. Reduce the square fragments gradually toward the lower silhouette and let them end at a clear baseline; do not dissolve hands, face or wing roots. Keep the thin rectangular frame and surrounding white space clean.
+```
+
+Keep the figure at 70–85% of image height. Preserve white space and the thin rectangular frame, confine the fragments to the frame, and use blue, violet or red as the single wing hue with no separate accent. The numerical scale and white-space requirements remain checks, not automatic passes.
 
 ## Restrictions and exceptions
 
@@ -90,16 +119,22 @@ Canvas: Portrait, 3:4. {negative_space_and_subject_scale}.
 [Subject] {subject}. If a reference image is provided, preserve the subject's identity, facial features, hairstyle and base colors. Change only the expression and pose.
 [Composition] {layout_subject_position_and_visual_flow}. Make the relationship between the elements clear at a glance.
 [Palette] {preset_palette}. Use {accent_color} as the only accent.
-[Direction] Use fine drafting lines, concentric circles, orbital paths, small diamonds and dots. Keep one focal idea and use props only to support it.
+[Direction] {preset_specific_direction}.
 Avoid: Text, signatures, watermarks, red cross emblems, real-world insignia, photorealistic backgrounds and multiple subjects. When regenerating, choose a new subject and focal idea. Shared motifs may recur.
 ```
 
-You can describe the scene in your preferred language. Have ChatGPT fill every placeholder in English before generating the image. See the [completed example for A](examples/eternal_night_A.md).
+You can describe the scene in your preferred language. Have ChatGPT fill every placeholder in English before generating the image. See the [v5.3 A](examples/v5.3_A.md), [C](examples/v5.3_C.md) and [E](examples/v5.3_E.md) trial prompts. The [original A example](examples/eternal_night_A.md) is retained as a historical v5 sample.
 
 1. State the scene in one sentence under Goal. Describe the adult subject, clothing and expression under [Subject].
 2. Set empty space and scale under Canvas, layout and visual flow under [Composition], and base colors and one accent under [Palette].
-3. Adapt [Direction] to the preset and combine the applicable negative prompts under Avoid. Follow preset-specific instructions where they differ from the shared settings.
+3. For A, C and E, insert the corresponding v5.3 Direction block once, instead of the generic direction. Apply the existing restrictions and preset-specific exceptions. For B and D retain the v5.2 Direction exactly: `Use fine drafting lines, concentric circles, orbital paths, small diamonds and dots. Keep one focal idea and use props only to support it.` Combine applicable negative prompts under Avoid. Follow preset-specific instructions where they differ from shared settings.
 4. For D, include the last two sentences of the D prompt in [Direction] once. They apply to the arch inlay and any visible flame or handheld glass. There is no need to add a flame or glass.
+
+## Changes in 5.3.0
+
+- Adopted the A, C and E composition Direction blocks used in the 2026-12-25 comparison, following the user's visual acceptance on 2026-12-26. B and D, including D's K10 M2, retain their v5.2 wording and settings.
+- Separated preset-specific Direction from generic drafting-line instructions. Kept existing adult-only, aspect ratio, palette, scale and negative-prompt constraints. In controlled comparisons, hold the subject, theme and conditions fixed across variants; the normal rule against repeating subject and focal idea is unchanged.
+- Added the three exact tested prompts and a [comparison record](validation/v5.3.0-comparison.md). Adoption is a human design decision, not certification that every generated image meets every constraint.
 
 ## Changes in 5.2.0
 
