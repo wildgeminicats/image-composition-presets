@@ -37,6 +37,8 @@ Keep the facial planes clear and smoothly shaded, with no decorative fragments c
 
 Keep the 70–95% scale, full-frame density, cool palette and one accent. Do not introduce rainbow or prismatic effects (the existing D-only exception is unchanged); keep stained-glass reflections within the prescribed palette. This latter restriction restates the existing rule, not a separate trial result.
 
+**Optional derivative:** [A · Jewel concentration / matte tulle (v1.0.0)](variants/A_jewel_matte_tulle.md). Select this instead of the glitter-tulle clause when crisp jewel reflections and subdued fabric sheen are intended. Original A remains the default.
+
 ## B_white_geometry · Geometric drawing on white
 
 - **Composition** — Center a large ring or triangle on the vertical axis. Place a small silhouette inside it or just below it. Suspend fine lines and small geometric symbols above and below.
