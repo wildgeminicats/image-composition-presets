@@ -31,6 +31,10 @@ Describe your idea in your preferred language. For example, ask ChatGPT to use p
 
 A, C and E were adopted after the comparison. B and D remain unchanged. The trial scores do not establish all-condition compliance.
 
+## Optional A variant (2026-12-28)
+
+[Jewel concentration / matte tulle](variants/A_jewel_matte_tulle.md) · [Sumire: exact generation prompt](examples/20261228_sumire_A_jewel_matte_tulle.txt). The original A v5.3.0 remains the default; the optional variant has its own version and comparison scope.
+
 ## Eternal Night · Preset A (historical v5 example)
 
 ![An adult woman smiling in starlight, surrounded by stained glass and jewels](examples/eternal_night_A.png)
